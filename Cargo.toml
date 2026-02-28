@@ -1,0 +1,10 @@
+[package]
+name = "md5"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+metal = "0.29"
+objc = "0.2"
+hex = "0.4"
+clap = { version = "4", features = ["derive"] }
